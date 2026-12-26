@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navaja &amp; Co. Barbería en Torrevieja · Cortes, barba y afeitado clásico (demo)</title>
+<meta name="description" content="Navaja & Co. es una barbería de demostración en Torrevieja creada por GEOS Digital: cortes, arreglo de barba y afeitado clásico con reserva de cita online. Web de ejemplo para barberías.">
+<link rel="canonical" href="https://cristian-cardona-dev.github.io/barberia-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Navaja & Co. Barbería · Torrevieja (demo de GEOS Digital)">
+<meta property="og:description" content="Cortes, barba y afeitado clásico en Torrevieja. Reserva tu cita. Web de demostración de GEOS Digital.">
+<meta property="og:url" content="https://cristian-cardona-dev.github.io/barberia-demo/">
+<meta property="og:image" content="https://cristian-cardona-dev.github.io/barberia-demo/hero.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Navaja & Co. Barbería · Torrevieja (demo)">
+<meta name="twitter:description" content="Cortes, barba y afeitado clásico en Torrevieja, con reserva de cita online.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"BarberShop","name":"Navaja & Co. Barbería","description":"Barbería ficticia de demostración creada por GEOS Digital. Los datos son de ejemplo.","url":"https://cristian-cardona-dev.github.io/barberia-demo/","telephone":"+34 600 000 000","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"Calle del Mar, 12","addressLocality":"Torrevieja","addressRegion":"Alicante","postalCode":"03181","addressCountry":"ES"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"15:00"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corte de pelo"},"price":"14.00","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corte y barba"},"price":"22.00","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Afeitado clásico"},"price":"16.00","priceCurrency":"EUR"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Necesito cita previa?","acceptedAnswer":{"@type":"Answer","text":"Recomendamos reservar cita para no esperar, pero atendemos sin cita si hay hueco."}},
+{"@type":"Question","name":"¿Cortáis el pelo a niños?","acceptedAnswer":{"@type":"Answer","text":"Sí, tenemos corte infantil para menores de 12 años."}},
+{"@type":"Question","name":"¿Puedo cancelar mi cita?","acceptedAnswer":{"@type":"Answer","text":"Sí, puedes cancelar o cambiar tu cita hasta 2 horas antes sin coste."}}]}
+]}
+</script>
+<style>
+:root{--carbon:#171310;--carbon2:#221b16;--crema:#f4ecdd;--arena:#e7dbc4;--tinta:#2b211a;--nota:#6b5847;--acento:#b08a4f;--cuero:#9a5a34;--tarjeta:#fffaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--tinta);line-height:1.6}
+h1,h2,h3{line-height:1.12;margin:0 0 .5em}h2{font-size:clamp(1.9rem,4vw,2.7rem)}p{margin:0 0 1em}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-band{background:var(--carbon);color:var(--arena);text-align:center;font-size:.85rem;padding:8px 16px;letter-spacing:.02em}
+.demo-band a{color:var(--acento)}
+header{position:sticky;top:0;z-index:50;background:rgba(23,19,16,.96);color:var(--crema)}
+.nav{display:flex;align-items:center;gap:26px;padding:14px 20px;max-width:1120px;margin:0 auto}
+.logo{font-size:1.35rem;font-weight:bold;letter-spacing:.04em;text-decoration:none}.logo span{color:var(--acento)}
+.nav nav{display:flex;gap:22px;margin-left:auto}.nav nav a{text-decoration:none;font-size:.98rem}.nav nav a:hover{color:var(--acento)}
+.btn{display:inline-block;background:var(--acento);color:var(--carbon);font-weight:bold;text-decoration:none;padding:12px 24px;border-radius:999px;border:2px solid var(--acento);cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:var(--cuero);border-color:var(--cuero);color:var(--crema)}
+.btn-ghost{background:transparent;color:var(--crema);border-color:var(--crema)}.btn-ghost:hover{background:var(--crema);color:var(--carbon);border-color:var(--crema)}
+.btn-nav{padding:9px 20px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;background:var(--carbon);color:var(--crema)}
+.hero-img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,19,16,.82) 0%,rgba(23,19,16,.45) 55%,rgba(23,19,16,.15) 100%)}
+.hero-content{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:90px 20px;width:100%;will-change:transform}
+.hero h1{font-size:clamp(3rem,8vw,5.6rem);letter-spacing:.01em}
+.hero .frase{font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--arena);max-width:560px}
+.hero .linea{font-size:.95rem;color:var(--arena);letter-spacing:.06em;text-transform:uppercase;margin-top:26px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+section{padding:76px 0}.alt{background:var(--arena)}.dark{background:var(--carbon);color:var(--crema)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;color:var(--cuero);font-weight:bold;margin-bottom:10px}
+.dark .eyebrow{color:var(--acento)}
+.servicios{list-style:none;margin:30px 0 0;padding:0}
+.servicio{display:flex;gap:18px;align-items:baseline;padding:18px 14px;border-bottom:1px solid var(--arena);border-radius:8px;transition:background .35s}
+.alt .servicio{border-bottom-color:#d8c8a8}
+.servicio:hover{background:rgba(176,138,79,.07)}
+.servicio h3{margin:0;font-size:1.25rem}
+.servicio p{margin:2px 0 0;color:var(--nota);font-size:.96rem}
+.servicio .precio{margin-left:auto;font-size:1.3rem;font-weight:bold;color:var(--cuero);white-space:nowrap}
+.servicio .dur{color:var(--nota);font-size:.88rem;white-space:nowrap}
+.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.foto{width:100%;height:100%;object-fit:cover;display:block}
+.marco{border-radius:14px;overflow:hidden;aspect-ratio:4/3}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.galeria figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.galeria img{width:100%;height:100%;object-fit:cover;display:block}
+.resenas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.resena{background:var(--tarjeta);border:1px solid var(--arena);border-radius:14px;padding:24px}
+.resena .estrellas{color:var(--acento);letter-spacing:.2em}
+.resena footer{color:var(--nota);font-size:.9rem;margin-top:12px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+label{font-weight:bold;font-size:.95rem;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--arena);border-radius:10px;background:var(--tarjeta);font-family:inherit;font-size:1rem;color:var(--tinta)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acento);outline-offset:1px}
+.full{grid-column:1/-1}
+.confirmacion{display:none;background:var(--carbon);color:var(--crema);border-radius:14px;padding:26px;margin-top:24px}
+.confirmacion.visible{display:block}
+.confirmacion strong{color:var(--acento)}
+details{border-bottom:1px solid var(--arena);padding:16px 4px}
+summary{cursor:pointer;font-weight:bold;font-size:1.08rem}
+details p{margin-top:10px;color:var(--nota)}
+.geos{text-align:center}
+.geos .redes{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.geos .redes a{color:var(--acento);text-decoration:none;font-weight:bold}
+footer.pie{background:var(--carbon);color:var(--arena);padding:44px 0 90px;font-size:.94rem}
+footer.pie a{color:var(--acento)}
+.pie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.barra-movil{display:none}
+@media(max-width:820px){
+ .nav nav{display:none}.dos-col{grid-template-columns:1fr}
+ .galeria{grid-template-columns:repeat(2,1fr)}.resenas{grid-template-columns:1fr}
+ form{grid-template-columns:1fr}.pie-grid{grid-template-columns:1fr}
+ .hero{min-height:76vh}
+ .barra-movil{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--carbon)}
+ .barra-movil a{flex:1;text-align:center;padding:15px 6px;color:var(--crema);text-decoration:none;font-weight:bold}
+ .barra-movil a:first-child{background:var(--acento);color:var(--carbon)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="demo-band">Web de demostración de <a href="https://cristian-cardona-dev.github.io/iniciativa-digital/">GEOS Digital</a> · Navaja &amp; Co. es una barbería ficticia; los datos son de ejemplo.</p>
+<header>
+  <div class="nav">
+    <a class="logo" href="#inicio">Navaja <span>&amp; Co.</span></a>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#galeria">Galería</a><a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a class="btn btn-nav" href="#reserva">Reservar cita</a>
+  </div>
+</header>
+<main id="inicio">
+  <section class="hero" aria-label="Navaja y Co. Barbería">
+    <img class="hero-img" data-parallax="0.12" src="hero.svg" srcset="hero-1280.svg 1280w, hero.svg 1920w" sizes="100vw" alt="Afeitado clásico con navaja en una barbería cálida de tonos carbón, cuero y dorado">
+    <div class="hero-content" data-parallax="-0.05">
+      <h1>Navaja &amp; Co.</h1>
+      <p class="frase">Cortes, barba y afeitado clásico en Torrevieja.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#reserva">Reservar cita</a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+      </div>
+      <p class="linea">Centro · Torrevieja — Mar a Vie 10:00–20:00 · Sáb 10:00–15:00</p>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <p class="eyebrow">Servicios y precios</p>
+      <h2>Lo que hacemos, sin letra pequeña</h2>
+      <p>Precios de ejemplo. Todos los servicios incluyen lavado, peinado y el consejo de tu barbero para mantenerlo en casa.</p>
+      <ul class="servicios">
+        <li class="servicio"><div><h3>Corte de pelo</h3><p>Clásico o degradado, a máquina y tijera.</p></div><span class="dur">30 min</span><span class="precio">14,00 €</span></li>
+        <li class="servicio"><div><h3>Corte y barba</h3><p>El completo: corte, perfilado y toalla caliente.</p></div><span class="dur">50 min</span><span class="precio">22,00 €</span></li>
+        <li class="servicio"><div><h3>Afeitado clásico</h3><p>Navaja, toallas calientes y bálsamo final.</p></div><span class="dur">40 min</span><span class="precio">16,00 €</span></li>
+        <li class="servicio"><div><h3>Arreglo de barba</h3><p>Perfilado, rebaje y aceites de acabado.</p></div><span class="dur">25 min</span><span class="precio">10,00 €</span></li>
+        <li class="servicio"><div><h3>Corte infantil</h3><p>Menores de 12 años, con paciencia.</p></div><span class="dur">25 min</span><span class="precio">11,00 €</span></li>
+        <li class="servicio"><div><h3>Ritual Navaja &amp; Co.</h3><p>Corte, afeitado clásico, mascarilla y masaje capilar.</p></div><span class="dur">80 min</span><span class="precio">32,00 €</span></li>
+      </ul>
+      <p style="margin-top:28px"><a class="btn" href="#reserva">Reservar cita</a></p>
+    </div>
+  </section>
+
+  <section id="nosotros" class="alt">
+    <div class="wrap dos-col">
+      <div>
+        <p class="eyebrow">Nosotros</p>
+        <h2>Barbería de barrio, oficio de siempre</h2>
+        <p>Navaja &amp; Co. es el ejemplo de cómo se vería la web de una barbería de Torrevieja: tres sillones, barberos con nombre propio y un ritual que no tiene prisa.</p>
+        <p>En una web real aquí irían vuestra historia, vuestro equipo y vuestras fotos. En esta demo todo es ficticio, pero la estructura es la que vendería: servicios claros, precios visibles y reserva en menos de un minuto.</p>
+      </div>
+      <div class="marco"><img class="foto" src="interior.svg" alt="Interior de barbería clásica con sillones de cuero, espejos y luz cálida" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="wrap">
+      <p class="eyebrow">Galería</p>
+      <h2>Así se ve Navaja &amp; Co.</h2>
+      <div class="galeria">
+        <figure><img src="degradado.svg" alt="Barbero haciendo un corte degradado con máquina" loading="lazy"></figure>
+        <figure><img src="barba.svg" alt="Perfilado de barba con navaja en primer plano" loading="lazy"></figure>
+        <figure><img src="herramientas.svg" alt="Herramientas de barbero: navaja, tijeras y brocha sobre cuero" loading="lazy"></figure>
+        <figure><img src="sillon.svg" alt="Sillón de barbero vintage de cuero marrón" loading="lazy"></figure>
+        <figure><img src="interior.svg" alt="Sillones de la barbería frente a los espejos" loading="lazy"></figure>
+        <figure><img src="hero.svg" alt="Afeitado clásico con toalla caliente" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-label="Reseñas de ejemplo">
+    <div class="wrap">
+      <p class="eyebrow">Reseñas de ejemplo</p>
+      <h2>Lo que dirían tus clientes</h2>
+      <div class="resenas">
+        <article class="resena"><p class="estrellas" aria-label="Cinco estrellas de ejemplo">★★★★★</p><p>«El mejor degradado que me han hecho en Torrevieja. Reservé desde el móvil y a mi hora estaba en el sillón.»</p><footer>Reseña de ejemplo · Cliente ficticio</footer></article>
+        <article class="resena"><p class="estrellas" aria-label="Cinco estrellas de ejemplo">★★★★★</p><p>«El afeitado clásico es otro nivel: toalla caliente, navaja y sin prisas. Repito cada dos semanas.»</p><footer>Reseña de ejemplo · Cliente ficticio</footer></article>
+        <article class="resena"><p class="estrellas" aria-label="Cinco estrellas de ejemplo">★★★★★</p><p>«Llevo a mi hijo y tienen una paciencia infinita. Precios claros y cero espera con cita.»</p><footer>Reseña de ejemplo · Cliente ficticio</footer></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reserva">
+    <div class="wrap">
+      <p class="eyebrow">Reserva de cita</p>
+      <h2>Reserva tu sillón</h2>
+      <p>Elige servicio, barbero y hora. Abrimos de martes a viernes de 10:00 a 20:00 y los sábados de 10:00 a 15:00; domingo y lunes cerramos. Puedes cancelar o cambiar tu cita hasta 2 horas antes sin coste.</p>
+      <form id="form-reserva" novalidate>
+        <div><label for="servicio">Servicio</label>
+          <select id="servicio" required>
+            <option value="Corte de pelo · 14,00 €">Corte de pelo · 14,00 €</option>
+            <option value="Corte y barba · 22,00 €">Corte y barba · 22,00 €</option>
+            <option value="Afeitado clásico · 16,00 €">Afeitado clásico · 16,00 €</option>
+            <option value="Arreglo de barba · 10,00 €">Arreglo de barba · 10,00 €</option>
+            <option value="Corte infantil · 11,00 €">Corte infantil · 11,00 €</option>
+            <option value="Ritual Navaja & Co. · 32,00 €">Ritual Navaja &amp; Co. · 32,00 €</option>
+          </select></div>
+        <div><label for="barbero">Barbero</label>
+          <select id="barbero"><option>Sin preferencia</option><option>Marco (ejemplo)</option><option>Diego (ejemplo)</option><option>Álex (ejemplo)</option></select></div>
+        <div><label for="fecha">Fecha</label><input type="date" id="fecha" required></div>
+        <div><label for="hora">Hora</label><select id="hora" required></select></div>
+        <div><label for="nombre">Tu nombre</label><input type="text" id="nombre" autocomplete="name" placeholder="Nombre" required></div>
+        <div><label for="telefono">Teléfono</label><input type="tel" id="telefono" autocomplete="tel" placeholder="600 000 000" required></div>
+        <div class="full"><button class="btn" type="submit">Confirmar cita</button></div>
+      </form>
+      <div class="confirmacion" id="confirmacion" role="status"></div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="alt">
+    <div class="wrap dos-col">
+      <div>
+        <p class="eyebrow">Ubicación y horario</p>
+        <h2>En el centro de Torrevieja</h2>
+        <p><strong>Calle del Mar, 12 · 03181 Torrevieja, Alicante</strong> (dirección de ejemplo).</p>
+        <p>Martes a viernes: 10:00–20:00<br>Sábado: 10:00–15:00<br>Domingo y lunes: cerrado</p>
+        <p>Teléfono y WhatsApp de ejemplo: +34 600 000 000. Aparcamiento público a 3 minutos y parada de autobús en la misma calle.</p>
+        <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Torrevieja+centro" target="_blank" rel="noopener">Cómo llegar</a></p>
+      </div>
+      <div class="marco"><img class="foto" src="sillon.svg" alt="Sillón de barbero listo para el siguiente cliente" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section aria-label="Preguntas frecuentes">
+    <div class="wrap">
+      <p class="eyebrow">Preguntas frecuentes</p>
+      <h2>Antes de venir</h2>
+      <details><summary>¿Necesito cita previa?</summary><p>Recomendamos reservar para no esperar, pero atendemos sin cita si hay hueco en el sillón.</p></details>
+      <details><summary>¿Cortáis el pelo a niños?</summary><p>Sí. El corte infantil es para menores de 12 años y lo hacemos con la misma calma que el de adulto.</p></details>
+      <details><summary>¿Qué productos usáis?</summary><p>En la web real aquí irían vuestras marcas. En esta demo, productos de ejemplo de barbería clásica: aceites, bálsamos y ceras al agua.</p></details>
+      <details><summary>¿Puedo cancelar o cambiar mi cita?</summary><p>Sí, hasta 2 horas antes sin coste, por teléfono o WhatsApp.</p></details>
+    </div>
+  </section>
+
+  <section class="dark geos">
+    <div class="wrap">
+      <p class="eyebrow">GEOS Digital</p>
+      <h2>¿Quieres una web así para tu barbería?</h2>
+      <p>Navaja &amp; Co. es una demostración de GEOS Digital: vídeos, imágenes, webs y automatizaciones para negocios locales, con tu revisión antes de publicar.</p>
+      <p><a class="btn" href="https://cristian-cardona-dev.github.io/iniciativa-digital/">Pedir propuesta a GEOS Digital</a></p>
+      <div class="redes">
+        <a href="https://www.instagram.com/geos.digital" target="_blank" rel="noopener">Instagram @geos.digital</a>
+        <a href="https://www.tiktok.com/@geosdigital" target="_blank" rel="noopener">TikTok @geosdigital</a>
+        <a href="https://www.facebook.com/1458244724041417" target="_blank" rel="noopener">Facebook GEOS Digital</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="pie">
+  <div class="wrap pie-grid">
+    <div><p><strong>Navaja &amp; Co. Barbería</strong><br>Calle del Mar, 12 · Torrevieja<br>+34 600 000 000 (ejemplo)</p></div>
+    <div><p><a href="#servicios">Servicios</a> · <a href="#galeria">Galería</a> · <a href="#reserva">Reservar cita</a> · <a href="#ubicacion">Ubicación</a></p></div>
+    <div><p>Web de demostración ficticia creada por <a href="https://cristian-cardona-dev.github.io/iniciativa-digital/">GEOS Digital</a>. Aviso legal y privacidad de ejemplo.</p></div>
+  </div>
+</footer>
+<nav class="barra-movil" aria-label="Acciones rápidas">
+  <a href="#reserva">Reservar</a><a href="tel:+34600000000">Llamar</a><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    var layers=[].slice.call(document.querySelectorAll('[data-parallax]'));
+    var mx=0,my=0,ticking=false;
+    function update(){
+      var y=window.scrollY||0, mobile=window.innerWidth<820, amp=mobile?0.4:1;
+      layers.forEach(function(el){
+        var f=parseFloat(el.getAttribute('data-parallax'))*amp;
+        el.style.transform='translate3d('+(mx*f*30)+'px,'+(y*f+my*f*20)+'px,0)';
+      });
+      ticking=false;
+    }
+    function req(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+    window.addEventListener('scroll',req,{passive:true});
+    window.addEventListener('resize',req);
+    window.addEventListener('mousemove',function(e){mx=(e.clientX/window.innerWidth-.5);my=(e.clientY/window.innerHeight-.5);req();},{passive:true});
+    update();
+  }
+  var fecha=document.getElementById('fecha'),hora=document.getElementById('hora');
+  var hoy=new Date();fecha.min=hoy.toISOString().slice(0,10);
+  function horas(){
+    hora.innerHTML='';
+    if(!fecha.value){hora.innerHTML='<option value="">Elige primero la fecha</option>';return;}
+    var d=new Date(fecha.value+'T12:00:00'),dia=d.getDay();
+    if(dia===0||dia===1){hora.innerHTML='<option value="">Cerrado: domingo y lunes</option>';return;}
+    var fin=dia===6?15:20;
+    for(var h=10;h<fin;h++){['00','30'].forEach(function(m){
+      var t=(h<10?'0':'')+h+':'+m,o=document.createElement('option');o.value=t;o.textContent=t;hora.appendChild(o);
+    });}
+  }
+  fecha.addEventListener('change',horas);horas();
+  document.getElementById('form-reserva').addEventListener('submit',function(e){
+    e.preventDefault();
+    var box=document.getElementById('confirmacion');
+    var nombre=document.getElementById('nombre').value.trim();
+    if(!fecha.value||!hora.value||!nombre){
+      box.innerHTML='<strong>Falta algo:</strong> elige fecha y hora dentro del horario y dinos tu nombre.';
+      box.classList.add('visible');return;
+    }
+    var f=new Date(fecha.value+'T12:00:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+    box.innerHTML='<strong>Cita reservada (demostración).</strong><br>'+nombre+', tu cita de '+document.getElementById('servicio').value+' con '+document.getElementById('barbero').value+' sería el '+f+' a las '+hora.value+'.<br>Esto es una demo de GEOS Digital: no se ha enviado ningún dato. En la web real recibirías confirmación y recordatorio por WhatsApp.';
+    box.classList.add('visible');
+    box.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
