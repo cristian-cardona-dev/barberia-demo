@@ -1,6 +1,6 @@
-# Navaja & Co. Barbería (demo de GEOS Digital)
+# Sal & Navaja — Barber Club (demo de GEOS Digital)
 
-> Navaja & Co. es una barbería ficticia de demostración en Torrevieja, creada por GEOS Digital para mostrar cómo sería la web de una barbería real. Todos los datos (dirección, teléfono, precios, reseñas) son de ejemplo.
+> Sal & Navaja es una barbería ficticia de demostración en Torrevieja, creada por GEOS Digital para mostrar cómo sería la web de una barbería real. Todos los datos (dirección, teléfono, precios, reseñas) son de ejemplo.
 
 ## Servicios de ejemplo
 - Corte de pelo: 14,00 € (30 min)
@@ -8,7 +8,7 @@
 - Afeitado clásico: 16,00 € (40 min)
 - Arreglo de barba: 10,00 € (25 min)
 - Corte infantil: 11,00 € (25 min)
-- Ritual Navaja & Co.: 32,00 € (80 min)
+- Ritual Sal & Navaja: 32,00 € (80 min)
 
 ## Horario de ejemplo
 - Martes a viernes: 10:00-20:00
